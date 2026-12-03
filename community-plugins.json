@@ -78076,5 +78076,12 @@
     "author": "donaldwuid",
     "description": "Edit a Markdown note as a mind map, with arrows, summaries, and tables. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "donaldwuid/PureMarkMap"
+  },
+  {
+    "id": "callout-links",
+    "name": "Callout Links",
+    "author": "koltensaccount",
+    "description": "Link text to callouts, search callouts across your vault, and insert synchronized callout embeds you can edit from anywhere.",
+    "repo": "koltensaccount/obsidian-callout-links"
   }
 ]
